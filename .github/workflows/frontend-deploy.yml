@@ -17,7 +17,7 @@ jobs:
 
       - name: Build de la imagen Docker
         run: |
-          docker build -t frontend-app ./frontend
+          docker build -t frontend-app .
 
       - name: Desplegar en EC2 mediante SSH
         uses: appleboy/ssh-action@master
