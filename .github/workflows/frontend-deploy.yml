@@ -35,5 +35,5 @@ jobs:
             sudo docker stop frontend-service || true
             sudo docker rm frontend-service || true
             # Aquí construimos dentro de la EC2 para simplificar esta fase
-            cd ~/frontend && sudo docker build -t frontend-app .
+            sudo docker build -t frontend-app .
             sudo docker run -d --name frontend-service -p 80:80 frontend-app
